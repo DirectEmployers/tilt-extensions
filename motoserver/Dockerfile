@@ -1,4 +1,4 @@
-FROM motoserver/moto:5.2.5
+FROM motoserver/moto:5.2.7
 
 ENV AWS_ACCESS_KEY_ID="test" \
     AWS_SECRET_ACCESS_KEY="test" \
